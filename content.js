@@ -37,7 +37,7 @@ const ads = [
     '.taboola',
     '.outbrain',
 ];
-chrome.runtime.onMessage.addListener
+browser.runtime.onMessage.addListener
 // function block() idea from meta AI
 function block() {
     ads.forEach(selector => {

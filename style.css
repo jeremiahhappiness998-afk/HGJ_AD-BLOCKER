@@ -24,6 +24,7 @@ body {
     background-color: red; border-radius: 10px;
 }
 
-/* #Acivate #Reload #Disable{
-    cursor: grab;
-} */
+#Acivate:hover{
+   box-shadow: 20px;
+   cursor: pointer;
+   } 

@@ -7,4 +7,7 @@ AD-Blocker/
 ├── style.css
 │-- background.js
 |__ icons/
-    |__Software.png
+    |__icon_16.png
+    |__icon_32.png
+    |__icon_48.png
+    |__icon_128.png

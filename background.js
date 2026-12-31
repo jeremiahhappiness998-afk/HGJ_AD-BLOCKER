@@ -10,10 +10,10 @@
 //     }
 
 // }
-// browser.runtime.onMessage.addListener(worker);
+// chrome.runtime.onMessage.addListener(worker);
 
 
-browser.webRequest.onBeforeRequest.addListener(
+chrome.webRequest.onBeforeRequest.addListener(
     function (details) { return { cancel: true }; },
     { urls: ["*://*.doubleclick.net/*"]
         ["*://*.adform.com/*"] 
@@ -27,6 +27,13 @@ browser.webRequest.onBeforeRequest.addListener(
         ["*://*.propellerads.com/*"]
         ["*://*.adsterra.com/*"]
         ["*://*.teads.com/*"]
+        ["*://*.dsp.cppl.com.ng/*"]
+        ["*://*.adsensecustomsearchads.com/*"]
+        ["*://*.syndicatedsearch.goog/*"]
+        ["*://*.YourAdChoices.com/*"]
+        // ["*://*.dsp.cppl.com.ng/*"]
+        
+        
 
     },
     ["blocking"]

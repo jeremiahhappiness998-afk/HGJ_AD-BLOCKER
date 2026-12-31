@@ -35,7 +35,7 @@ HGJ AD-Blocker PRO is an AD blocker that block ads based on Easy-lists elements 
 * CODNG ASSISTANT: Meta AI, CS50.ai, Chatgpt.
 * research: google gemini
 * NOTE: All the list of ad web to block you see are from ai as they are long and much.
- NOTE: not copy and paste; All the AIs were used  to know something and lines of code when stucked.
+ NOTE: not copy and paste; All the AIs were used  to know something and lines of code when stucked, except the easy list that i had to copy it,the easy list is the one that constain that elements,and attribute to block in the old version.
 
 ## FOLDER CONTENT OF THE AD/FOLDER STRUCTURE:
 AD-Blocker/

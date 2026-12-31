@@ -28,6 +28,7 @@ const ads = [
 
     // iframe ads
     'iframe[src*="ad"]',
+    'iframe[src*="doubleclick.net"]',
     'iframe[id*="ad"]',
 
     // Specific ad networks

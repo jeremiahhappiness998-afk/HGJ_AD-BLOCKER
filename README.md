@@ -30,10 +30,12 @@ HGJ AD-Blocker PRO is an AD blocker that block ads based on Easy-lists elements 
 * 3. It can access all active Tabs
 
 
+
 ## ASSISTANT:
 * CODNG ASSISTANT: Meta AI, CS50.ai, Chatgpt.
 * research: google gemini
- NOTE: not copy and paste; All the AIs were used  to know something and lines of code when stucked.
+* NOTE: All the list of ad web to block you see are from ai as they are long and much.
+ NOTE: not copy and paste; All the AIs were used  to know something and lines of code when stucked, except the easy list that i had to copy it,the easy list is the one that constain that elements,and attribute to block in the old version.
 
 ## FOLDER CONTENT OF THE AD/FOLDER STRUCTURE:
 AD-Blocker/
@@ -45,7 +47,10 @@ AD-Blocker/
 ├── style.css
 │-- background.js
 |__ icons/
-    |__Software.png
+    |__icon_16.png
+    |__icon_32.png
+    |__icon_48.png
+    |__icon_128.png
 
 
 ### USE OF THE FILES IN THE FOLDER

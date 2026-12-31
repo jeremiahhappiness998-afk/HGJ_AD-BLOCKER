@@ -28,6 +28,7 @@ const ads = [
 
     // iframe ads
     'iframe[src*="ad"]',
+    'iframe[src*="doubleclick.net"]',
     'iframe[id*="ad"]',
 
     // Specific ad networks
@@ -37,7 +38,7 @@ const ads = [
     '.taboola',
     '.outbrain',
 ];
-browser.runtime.onMessage.addListener
+chrome.runtime.onMessage.addListener
 // function block() idea from meta AI
 function block() {
     ads.forEach(selector => {

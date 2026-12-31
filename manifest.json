@@ -4,12 +4,11 @@
     "version": "2.0",
     "description": "HGJ AD-BLOCKER PRO is a chrome extension for blocking unwanted ADS and popups that disrupt your work online",
     "permissions": [
-        "webRequest",
         "activeTab",
         "declarativeNetRequest",
         "tabs"
     ],
-    "declarative_net_requests": {
+    "declarative_net_request": {
         "rule_resources": [
             {
                 "id": "ruleset_1",

@@ -13,24 +13,23 @@
 // chrome.runtime.onMessage.addListener(worker);
 
 
-chrome.webRequest.onBeforeRequest.addListener(
+chrome.declarativeNetRequest.onBeforeRequest.addListener(
     function (details) { return { cancel: true }; },
-    { urls: ["*://*.doubleclick.net/*"]
-        ["*://*.adform.com/*"] 
-        ["*://*.magnite.com/*"]
-        ["*://*.indexexchange.com/*"]
-        ["*://*.openx.com/*"]
-        ["*://*.equativ.com/*"]
-        ["*://*.adbutler.com/*"]
-        ["*://*.kevel.com/*"]
-        ["*://*.media.net.com/*"]
-        ["*://*.propellerads.com/*"]
-        ["*://*.adsterra.com/*"]
-        ["*://*.teads.com/*"]
-        ["*://*.dsp.cppl.com.ng/*"]
-        ["*://*.adsensecustomsearchads.com/*"]
-        ["*://*.syndicatedsearch.goog/*"]
-        ["*://*.YourAdChoices.com/*"]
+    { urls: ["*://*.doubleclick.net/*",
+        "*://*.adform.com/*",
+        "*://*.magnite.com/*",
+        "*://*.indexexchange.com/*",
+        "*://*.equativ.com/*",
+        "*://*.adbutler.com/*",
+        "*://*.kevel.com/*",
+        "*://*.media.net/*",
+        "*://*.propellerads.com/*",
+        "*://*.adsterra.com/*",
+        "*://*.teads.com/*",
+        "*://*.dsp.cppl.com.ng/*",
+        "*://*.adsensecustomsearchads.com/*",
+        "*://*.syndicatedsearch.goog/*",
+        "*://*.youradChoices.com/*"]
         // ["*://*.dsp.cppl.com.ng/*"]
         
         
